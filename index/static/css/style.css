@@ -1,0 +1,78 @@
+/*Użyte
+/* @link https://utopia.fyi/type/calculator?c=360,18,1.2,1240,20,1.25,5,2,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12 */
+
+:root {
+  --step--2: clamp(0.7813rem, 0.7736rem + 0.0341cqi, 0.8rem);
+  --step--1: clamp(0.9375rem, 0.9119rem + 0.1136cqi, 1rem);
+  --step-0: clamp(1.125rem, 1.0739rem + 0.2273cqi, 1.25rem);
+  --step-1: clamp(1.35rem, 1.2631rem + 0.3864cqi, 1.5625rem);
+  --step-2: clamp(1.62rem, 1.4837rem + 0.6057cqi, 1.9531rem);
+  --step-3: clamp(1.944rem, 1.7405rem + 0.9044cqi, 2.4414rem);
+  --step-4: clamp(2.3328rem, 2.0387rem + 1.3072cqi, 3.0518rem);
+  --step-5: clamp(2.7994rem, 2.384rem + 1.8461cqi, 3.8147rem);
+}
+
+body{
+    background-color:#FFFFF0 !important;
+    color:#e8e0c7;
+    font-family: Georgia, serif;
+}
+
+
+.navbar{
+    background-color: #251605 !important;
+    border-bottom:2px solid #c9a66b;
+}
+
+.navbar .container{
+    margin-left: 25px;
+    padding-left:0px;
+    padding-right:10px;
+}
+/* logo */
+.navbar-brand img{
+    margin-left: 0;
+    transition:0.3s;
+}
+
+.navbar-brand img:hover{
+    transform:scale(1.05);
+}
+
+
+/* linki w menu */
+.navbar .nav-link{
+    color:#e8e0c7 !important;
+    font-size:17px;
+    margin-left:15px;
+}
+
+
+/* efekt po najechaniu */
+.navbar .nav-link:hover{
+    color:#c9a66b !important;
+}
+
+
+/* aktywna strona */
+.navbar .nav-link.active{
+    color:#c9a66b !important;
+}
+
+
+/* ===== CONTENT ===== */
+
+section{
+    background:#2a2a2a;
+    margin:40px auto;
+    padding:30px;
+    border:1px solid #c9a66b;
+    border-radius:10px;
+    max-width:900px;
+}
+
+
+/* nagłówki */
+h1,h2,h3{
+    color:#c9a66b;
+}
