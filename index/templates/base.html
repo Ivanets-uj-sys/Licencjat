@@ -1,6 +1,7 @@
 {% load static %}
+{% load i18n %}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ LANGUAGE_CODE }}">
 <head>
     <meta charset="UTF-8">
     <title>Digital Wonder Room</title>
@@ -9,27 +10,36 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
 <body>
-<nav class="navbar navbar-expand-lg">
+<nav class="navbar navbar-expand-lg navbar-dark">
     <div class="container">
         <a class="navbar-brand d-flex align-items-center" href="#">
             <img src="{% static 'img/logo_gold.png' %}" alt="logo" width="100" class="me-2">
         </a>
+        <h1>Digital Wonder Room</h1>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
             <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="menu">
+
             <ul class="navbar-nav ms-auto">
-
                 <li class="nav-item">
-                  <a class="nav-link" href="#">Home</a>
+                 <form action="{% url 'set_language' %}" method="post">
+                    {% csrf_token %}
+                    <input name="next" type="hidden" value="{{ request.path }}">
+                    <button name="language" value="pl" type="submit" class="btn-link text-white me-2">Polski</button>
+                    <button name="language" value="en" type="submit" class="btn-link text-white me-2">English</button>
+                 </form>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link fs-6 fs-sm-5 fs-lg-4" href="#">{% trans "Home" %}</a>
                 </li>
 
                 <li class="nav-item">
-                  <a class="nav-link" href="#">About</a>
+                  <a class="nav-link fs-6 fs-sm-5 fs-lg-4" href="#">{% trans "About" %}</a>
                 </li>
 
                 <li class="nav-item">
-                  <a class="nav-link" href="#">Login</a>
+                  <a class="nav-link fs-6 fs-sm-5 fs-lg-4" href="#">{% trans "Login" %}</a>
                 </li>
 
             </ul>
@@ -38,5 +48,6 @@
 </nav>
 {% block content %}
 {% endblock %}
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

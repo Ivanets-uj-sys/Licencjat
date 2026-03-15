@@ -1,6 +1,6 @@
-/*Użyte
+/*Użyty kalkulator do przeliczenia najlepszych rozmiarów tekstu
 /* @link https://utopia.fyi/type/calculator?c=360,18,1.2,1240,20,1.25,5,2,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12 */
-
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
 :root {
   --step--2: clamp(0.7813rem, 0.7736rem + 0.0341cqi, 0.8rem);
   --step--1: clamp(0.9375rem, 0.9119rem + 0.1136cqi, 1rem);
@@ -11,11 +11,37 @@
   --step-4: clamp(2.3328rem, 2.0387rem + 1.3072cqi, 3.0518rem);
   --step-5: clamp(2.7994rem, 2.384rem + 1.8461cqi, 3.8147rem);
 }
+h1{
+    font-size: var(--step-4);
+    font-family:'Cinzel', serif;
+    letter-spacing:2px;
+    color: #c9a66b !important;
+}
 
+h2{
+    font-size: var(--step-3);
+}
+
+h3{
+    font-size: var(--step-2);
+}
+
+h4{
+    font-size: var(--step-1);
+}
+
+h5{
+    font-size: var(--step-0);
+}
+
+h6{
+    font-size: var(--step--1);
+}
 body{
     background-color:#FFFFF0 !important;
     color:#e8e0c7;
     font-family: Georgia, serif;
+    font-size: var(--step-0);
 }
 
 
@@ -45,8 +71,21 @@ body{
     color:#e8e0c7 !important;
     font-size:17px;
     margin-left:15px;
+    white-space: nowrap;
+}
+.navbar form button {
+    border: none;
+    background: transparent;
+    color: #ae995a; /* taki sam jak linki */
+    padding: 0 0.5rem;
+    font-size:17px;
+    margin-left:7px;
 }
 
+.navbar form button:hover {
+    text-decoration: underline;
+    background: transparent;
+}
 
 /* efekt po najechaniu */
 .navbar .nav-link:hover{
@@ -59,8 +98,6 @@ body{
     color:#c9a66b !important;
 }
 
-
-/* ===== CONTENT ===== */
 
 section{
     background:#2a2a2a;
